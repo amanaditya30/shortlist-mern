@@ -1,0 +1,305 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font:
+    14px Arial,
+    sans-serif;
+  color: #20243c;
+  background: #f6f7fc;
+}
+nav,
+.panel,
+article,
+dialog {
+  background: white;
+  border: 1px solid #e3e5ef;
+}
+nav header,
+main {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+header,
+strong,
+b,
+button,
+article,
+.field,
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header {
+  justify-content: space-between;
+}
+nav header {
+  height: 74px;
+  color: #68718a;
+}
+nav strong {
+  font-size: 23px;
+  letter-spacing: -1px;
+  color: #232443;
+}
+b {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  justify-content: center;
+  flex: none;
+}
+nav b,
+.primary {
+  background: #5743d8;
+  color: white;
+}
+svg {
+  width: 18px;
+}
+nav svg,
+article svg {
+  width: 22px;
+}
+main {
+  padding: 40px 0;
+}
+h1 {
+  font-size: 34px;
+  letter-spacing: -1.3px;
+  margin: 0;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 0;
+  padding: 8px;
+  border-radius: 8px;
+  min-width: 0;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  display: inline-flex;
+  color: #70778c;
+}
+button:hover {
+  background: #eeecff;
+  color: #4938c5;
+}
+button:disabled {
+  opacity: 0.55;
+}
+.primary {
+  padding: 11px 18px;
+  font-weight: bold;
+  gap: 7px;
+}
+.primary:hover {
+  background: #4331ba;
+  color: white;
+}
+section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 26px 0;
+}
+article,
+.panel,
+dialog {
+  border-radius: 16px;
+  box-shadow: 0 3px 6px #22335504;
+  overflow: hidden;
+}
+article {
+  padding: 22px;
+  color: #606880;
+  gap: 16px;
+}
+article strong {
+  color: #191f39;
+  font-size: 28px;
+  margin-top: 5px;
+}
+article b {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+}
+.tone0 {
+  background: #eeeaff;
+  color: #6044cf;
+}
+.tone1 {
+  background: #e7f1ff;
+  color: #205eb4;
+}
+.tone2 {
+  background: #fff1d9;
+  color: #985006;
+}
+.tone3 {
+  background: #daf7ef;
+  color: #087556;
+}
+.tone4 {
+  background: #eef0f5;
+  color: #556078;
+}
+.panel header {
+  padding: 20px 24px;
+}
+.field,
+label > * {
+  border: 1px solid #dfe1ed;
+  border-radius: 9px;
+  padding: 4px 10px;
+  gap: 4px;
+}
+.field {
+  color: #606780;
+  min-width: 0;
+}
+.field input {
+  width: 270px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1.35fr 0.8fr 0.85fr 78px;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 24px;
+  border-bottom: 1px solid #eceef6;
+  overflow-wrap: anywhere;
+}
+.titles {
+  background: #f8f9fd;
+  color: #666f86;
+  text-transform: uppercase;
+  font: bold 11px Arial;
+  letter-spacing: 1px;
+}
+.grid > :last-child {
+  text-align: right;
+}
+.row:hover {
+  background: #fafaff;
+}
+.pill {
+  font-size: 12px;
+  border-radius: 22px;
+  padding: 6px 11px;
+  justify-self: start;
+  gap: 6px;
+  font-weight: bold;
+}
+.pill:before {
+  content: "";
+  background: currentColor;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+footer,
+time {
+  color: #69718a;
+}
+footer,
+center {
+  padding: 18px 24px;
+  font-size: 13px;
+}
+dialog {
+  width: min(440px, 94%);
+  padding: 24px;
+  overflow: auto;
+  color: inherit;
+}
+dialog::backdrop {
+  background: #16183166;
+}
+label {
+  display: block;
+  text-transform: capitalize;
+  margin-bottom: 16px;
+}
+label > * {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+}
+textarea {
+  resize: vertical;
+}
+h2 {
+  margin: 0;
+}
+form header {
+  margin-bottom: 20px;
+}
+[role="alert"] {
+  color: #a32645;
+}
+@media (max-width: 800px) {
+  section {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  article {
+    padding: 12px;
+    font-size: 12px;
+    gap: 8px;
+  }
+  article b {
+    width: 32px;
+    height: 34px;
+  }
+  article strong {
+    font-size: 22px;
+  }
+  .titles,
+  nav span {
+    display: none;
+  }
+  .grid.row {
+    grid-template-columns: 1fr auto;
+    padding: 14px;
+  }
+  .row > :nth-child(2) {
+    grid-row: 2;
+  }
+  .row > div {
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .row time {
+    grid-column: 2;
+    text-align: right;
+  }
+  .panel header {
+    padding: 12px;
+    flex-wrap: wrap;
+  }
+  .field:first-child {
+    width: 100%;
+  }
+  h1 {
+    font-size: 23px;
+  }
+  .primary {
+    padding: 8px;
+    font-size: 13px;
+  }
+  main {
+    padding-top: 22px;
+  }
+}
